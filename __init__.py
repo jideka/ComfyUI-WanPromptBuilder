@@ -1,0 +1,10 @@
+from .wan_prompt_builder import NODE_CLASS_MAPPINGS as M1, NODE_DISPLAY_NAME_MAPPINGS as D1
+from .wan_prompt_builder_trio import NODE_CLASS_MAPPINGS as M2, NODE_DISPLAY_NAME_MAPPINGS as D2
+from .wan_prompt_builder_vision import NODE_CLASS_MAPPINGS as M3, NODE_DISPLAY_NAME_MAPPINGS as D3
+
+NODE_CLASS_MAPPINGS = {**M1, **M2, **M3}
+NODE_DISPLAY_NAME_MAPPINGS = {**D1, **D2, **D3}
+
+WEB_DIRECTORY = "./web/js"
+
+__all__ = ["NODE_CLASS_MAPPINGS", "NODE_DISPLAY_NAME_MAPPINGS", "WEB_DIRECTORY"]
